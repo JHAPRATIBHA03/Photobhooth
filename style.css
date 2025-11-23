@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black; /* Page background black */
+  margin: 0;
+}
+
+.photobooth {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background-color: white;  /* Booth box is white */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+  color: black;  /* Default text inside is black */
+}
+
+h1 {
+  margin: 0;
+  color: black; /* Heading black */
+  gap:0;
+}
+
+#videoElement {
+  width: 100%;
+  max-width: 400px;
+  border: 3px solid black; /* Black border around video */
+  border-radius: 8px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filter-btn {
+  background-color: #eee;
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: black;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+#photosContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#photosContainer img {
+  border: 2px solid black; /* Black border around preview images */
+  border-radius: 8px;
+  width: 120px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#countdown {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 100px;
+  font-weight: bold;
+  color: red;
+  display: none;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+/* Final blue photobooth strip */
+.strip-frame {
+  width: 320px;          /* overall strip width */
+  height: 520px;         /* overall strip height */
+  background: #0d2c55;   /* navy blue */
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Each white slot for photos */
+.strip-frame .slot {
+  width: 100%;
+  flex: 1;
+  background: #fff;
+  margin: 6px 0;
+  border: 3px solid #f0e6d6;  /* light beige border */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Photos inside the slots */
+.strip-frame .slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

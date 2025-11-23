@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Booth Strip</title>
+  <link rel="stylesheet" href="style.css">
+<style>
+    body {
+      background-image: url('net.jpg'); /* path to your image */
+     background-size: 100% 100%;  /* fit full width & height */
+      background-position: center; /* center it */
+      background-repeat: no-repeat; /* no tiling */
+      height: 100vh;               /* full viewport height */
+      margin: 0;       
+                /* remove default body margin */
+    }
+  </style>
+</head>
+<body>
+  <div class="photobooth">
+    <h1 class="h1">📸Photo Booth</h1>
+    <video id="videoElement" autoplay></video>
+    
+
+    <!--filters-->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="none">Normal</button>
+      <button class="filter-btn" data-filter="grayscale(100%)">Grayscale</button>
+      <button class="filter-btn" data-filter="sepia(100%)">Sepia</button>
+      <button class="filter-btn" data-filter="invert(100%)">Invert</button>
+      <button class="filter-btn" data-filter="contrast(200%)">High Contrast</button>
+      <button class="filter-btn" data-filter="brightness(150%)">Bright</button>
+    </div>
+
+    <button id="captureButton">Take Photo</button>
+
+    <div id="photosContainer"></div>
+
+    <div class="actions">
+      <button id="retakeButton" style="display:none;">Retake</button>
+      <button id="downloadButton" style="display:none;">Download Strip</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
